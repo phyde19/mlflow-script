@@ -1,0 +1,13 @@
+# Core — MLflow with Databricks extras (tracing, genai, UC, autolog)
+mlflow[databricks]>=3.1.0
+
+# Loads .env file into environment variables
+python-dotenv>=1.0.0
+
+# ─── Optional ─────────────────────────────────────────────────────────────────
+# Section 5 (Evaluation Datasets): requires Databricks Connect for Serverless Spark
+# databricks-connect>=15.1.0
+
+# Section 6 (Evaluation Runs via OpenAI): uncomment if pointing at a real LLM
+# openai>=1.0.0
+# databricks-openai>=0.1.0
